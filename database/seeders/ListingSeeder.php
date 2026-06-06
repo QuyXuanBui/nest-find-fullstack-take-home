@@ -27,7 +27,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 38,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'workspace', 'balcony', 'air_conditioning', 'kitchen'],
-                'description' => 'Căn hộ Studio hiện đại tại quận Ba Đình, thiết kế tinh tế. Nơi đây có ban công thoáng mát và không gian cực kỳ yên tĩnh để làm việc lý tưởng.',
+                'description' => 'Căn hộ Studio hiện đại tại quận Ba Đình, thiết kế tinh tế. Nơi đây có ban công thoáng mát và không gian cực kỳ yên tĩnh để làm việc lý tưởng. / Modern studio apartment in Ba Dinh district, exquisite design. Features a cool balcony and an extremely quiet space ideal for work.',
             ],
             [
                 'title' => 'Lake View Villa in Tay Ho',
@@ -41,7 +41,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 15,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['pool', 'wifi', 'workspace', 'balcony', 'kitchen', 'parking', 'bbq'],
-                'description' => 'Biệt thự sang trọng view trực diện Hồ Tây. Sân vườn rộng rãi, có hồ bơi riêng biệt. Khu vực an ninh, yên tĩnh để làm việc hoặc nghỉ dưỡng cùng gia đình.',
+                'description' => 'Biệt thự sang trọng view trực diện Hồ Tây. Sân vườn rộng rãi, có hồ bơi riêng biệt. Khu vực an ninh, yên tĩnh để làm việc hoặc nghỉ dưỡng cùng gia đình. / Luxury villa with direct view of West Lake. Spacious garden with private pool. Secure, quiet area ideal for work or family vacation.',
             ],
             [
                 'title' => 'Cozy Apartment near Hoan Kiem Lake',
@@ -55,7 +55,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 92,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'air_conditioning', 'kitchen', 'balcony', 'washing_machine'],
-                'description' => 'Căn hộ ấm cúng nằm ngay trung tâm quận Hoàn Kiếm, chỉ cách hồ Gươm vài phút đi bộ. Căn hộ gần trung tâm mua sắm, ẩm thực và có ban công thoáng mát hướng phố.',
+                'description' => 'Căn hộ ấm cúng nằm ngay trung tâm quận Hoàn Kiếm, chỉ cách hồ Gươm vài phút đi bộ. Căn hộ gần trung tâm mua sắm, ẩm thực và có ban công thoáng mát hướng phố. / Cozy apartment located right in the center of Hoan Kiem District, just a few minutes\' walk from Hoan Kiem Lake. Close to shopping centers, dining, and features a breezy balcony overlooking the street.',
             ],
             [
                 'title' => 'Minimalist Studio in Dong Da',
@@ -69,7 +69,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 24,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'workspace', 'air_conditioning', 'kitchen'],
-                'description' => 'Studio tối giản, tiết kiệm chi phí tại Đống Đa. Không gian nhỏ gọn, yên tĩnh để làm việc học tập, đầy đủ tiện nghi cơ bản cho khách lưu trú.',
+                'description' => 'Studio tối giản, tiết kiệm chi phí tại Đống Đa. Không gian nhỏ gọn, yên tĩnh để làm việc học tập, đầy đủ tiện nghi cơ bản cho khách lưu trú. / Minimalist, budget-friendly studio in Dong Da. Compact and quiet space for working or studying, equipped with essential amenities.',
             ],
             [
                 'title' => 'Luxury Penthouse in Cau Giay',
@@ -83,7 +83,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 18,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'workspace', 'balcony', 'air_conditioning', 'kitchen', 'gym', 'parking'],
-                'description' => 'Căn hộ chung cư cao cấp Penthouse tại Cầu Giấy. Thiết kế sang trọng, tầm nhìn panorama toàn thành phố, ban công thoáng mát đón gió tự nhiên.',
+                'description' => 'Căn hộ chung cư cao cấp Penthouse tại Cầu Giấy. Thiết kế sang trọng, tầm nhìn panorama toàn thành phố, ban công thoáng mát đón gió tự nhiên. / High-class Penthouse apartment in Cau Giay. Luxury design, panoramic city views, and a cool balcony welcoming natural breeze.',
             ],
             [
                 'title' => 'Romantic Attic Studio in Tay Ho',
@@ -97,7 +97,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 45,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'workspace', 'balcony', 'kitchen'],
-                'description' => 'Căn gác mái studio lãng mạn tại Tây Hồ. Rất nhiều cây xanh, ban công thoáng mát thích hợp đọc sách và vô cùng yên tĩnh để làm việc từ xa.',
+                'description' => 'Căn gác mái studio lãng mạn tại Tây Hồ. Rất nhiều cây xanh, ban công thoáng mát thích hợp đọc sách và vô cùng yên tĩnh để làm việc từ xa. / Romantic attic studio in Tay Ho. Lots of greenery, breezy balcony perfect for reading and extremely quiet for remote work.',
             ],
             [
                 'title' => 'Modern Townhouse in Hai Ba Trung',
@@ -111,7 +111,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 12,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'kitchen', 'parking', 'balcony', 'air_conditioning'],
-                'description' => 'Nhà nguyên căn hiện đại tại quận Hai Bà Trưng, vị trí gần trung tâm thuận tiện di chuyển. Thích hợp cho gia đình hoặc nhóm bạn du lịch.',
+                'description' => 'Nhà nguyên căn hiện đại tại quận Hai Bà Trưng, vị trí gần trung tâm thuận tiện di chuyển. Thích hợp cho gia đình hoặc nhóm bạn du lịch. / Modern townhouse in Hai Ba Trung district, centrally located for easy travel. Suitable for families or groups of traveling friends.',
             ],
             [
                 'title' => 'Garden House in Long Bien',
@@ -125,7 +125,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 29,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'workspace', 'kitchen', 'parking', 'bbq'],
-                'description' => 'Nhà vườn thanh bình tại Long Biên. Không khí trong lành, có sân nướng BBQ ngoài trời, cực kỳ yên tĩnh để làm việc và nghỉ dưỡng lánh xa khói bụi.',
+                'description' => 'Nhà vườn thanh bình tại Long Biên. Không khí trong lành, có sân nướng BBQ ngoài trời, cực kỳ yên tĩnh để làm việc và nghỉ dưỡng lánh xa khói bụi. / Peaceful garden house in Long Bien. Fresh air, outdoor BBQ yard, extremely quiet for working and relaxing away from city dust.',
             ],
             
             // --- DA NANG ---
@@ -141,7 +141,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 64,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1502005229762-fc1b2b812ca5?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'workspace', 'balcony', 'air_conditioning', 'kitchen', 'pool'],
-                'description' => 'Căn hộ sát biển Mỹ Khê quận Sơn Trà. Có hồ bơi vô cực trên tầng thượng, ban công thoáng mát ngắm bình minh biển tuyệt đẹp.',
+                'description' => 'Căn hộ sát biển Mỹ Khê quận Sơn Trà. Có hồ bơi vô cực trên tầng thượng, ban công thoáng mát ngắm bình minh biển tuyệt đẹp. / Beachfront apartment near My Khe Beach, Son Tra district. Rooftop infinity pool and a breezy balcony for beautiful ocean sunrise views.',
             ],
             [
                 'title' => 'Ocean View Villa in Ngu Hanh Son',
@@ -155,7 +155,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 11,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['pool', 'wifi', 'balcony', 'kitchen', 'parking', 'gym'],
-                'description' => 'Biệt thự biển đẳng cấp tại Ngũ Hành Sơn. Bể bơi lớn ngoài trời, phòng ngủ view đại dương, không gian yên tĩnh và cực kỳ sang trọng.',
+                'description' => 'Biệt thự biển đẳng cấp tại Ngũ Hành Sơn. Bể bơi lớn ngoài trời, phòng ngủ view đại dương, không gian yên tĩnh và cực kỳ sang trọng. / Premium oceanfront villa in Ngu Hanh Son. Large outdoor pool, ocean-view bedrooms, quiet and extremely luxurious space.',
             ],
             [
                 'title' => 'Riverside Studio in Hai Chau',
@@ -169,7 +169,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 41,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'workspace', 'air_conditioning', 'kitchen', 'balcony'],
-                'description' => 'Studio ven sông Hàn thơ mộng thuộc quận Hải Châu. Gần trung tâm thành phố, thuận tiện đi lại, phòng có không gian yên tĩnh để làm việc.',
+                'description' => 'Studio ven sông Hàn thơ mộng thuộc quận Hải Châu. Gần trung tâm thành phố, thuận tiện đi lại, phòng có không gian yên tĩnh để làm việc. / Lovely riverside studio along the Han River, Hai Chau district. Close to the city center, convenient transit, quiet space for work.',
             ],
             [
                 'title' => 'Cozy Townhouse in Cam Le',
@@ -183,7 +183,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 8,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'kitchen', 'parking', 'air_conditioning'],
-                'description' => 'Nhà riêng ấm cúng tại Cẩm Lệ Đà Nẵng. Thích hợp cho gia đình lưu trú dài ngày, giá cả bình dân, đầy đủ trang thiết bị gia đình.',
+                'description' => 'Nhà riêng ấm cúng tại Cẩm Lệ Đà Nẵng. Thích hợp cho gia đình lưu trú dài ngày, giá cả bình dân, đầy đủ trang thiết bị gia đình. / Cozy private house in Cam Le, Da Nang. Suitable for long-term family stays, affordable pricing, fully equipped.',
             ],
 
             // --- HO CHI MINH CITY ---
@@ -199,7 +199,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 105,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1560185007-c5ca9d2c014d?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'workspace', 'balcony', 'air_conditioning', 'kitchen', 'pool', 'gym'],
-                'description' => 'Căn hộ chung cư cao cấp nằm ngay tại trung tâm Quận 1. Đầy đủ tiện ích hồ bơi, phòng gym, ban công thoáng mát nhìn ra Landmark 81 cực đẹp.',
+                'description' => 'Căn hộ chung cư cao cấp nằm ngay tại trung tâm Quận 1. Đầy đủ tiện ích hồ bơi, phòng gym, ban công thoáng mát nhìn ra Landmark 81 cực đẹp. / High-end apartment in the heart of District 1. Full amenities including pool, gym, breezy balcony with a stunning view of Landmark 81.',
             ],
             [
                 'title' => 'Chic Studio in District 3',
@@ -213,7 +213,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 57,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'workspace', 'air_conditioning', 'kitchen', 'balcony'],
-                'description' => 'Căn hộ studio phong cách thời thượng tại Quận 3. Thiết kế nhiều cửa sổ, có ban công thoáng mát và vô cùng yên tĩnh để làm việc từ xa.',
+                'description' => 'Căn hộ studio phong cách thời thượng tại Quận 3. Thiết kế nhiều cửa sổ, có ban công thoáng mát và vô cùng yên tĩnh để làm việc từ xa. / Chic studio apartment in District 3. Multi-window design, breezy balcony, and extremely quiet for remote work.',
             ],
             [
                 'title' => 'Green Villa in District 2 (Thao Dien)',
@@ -227,7 +227,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 22,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['pool', 'wifi', 'workspace', 'balcony', 'kitchen', 'parking', 'bbq'],
-                'description' => 'Biệt thự sân vườn xanh mát tại Thảo Điền Quận 2. Khu biệt thự biệt lập cực kỳ yên tĩnh để làm việc và nghỉ ngơi, có bể bơi lớn riêng.',
+                'description' => 'Biệt thự sân vườn xanh mát tại Thảo Điền Quận 2. Khu biệt thự biệt lập cực kỳ yên tĩnh để làm việc và nghỉ ngơi, có bể bơi lớn riêng. / Green garden villa in Thao Dien, District 2. Secluded villa compound, extremely quiet for work and relaxation, with a private pool.',
             ],
             [
                 'title' => 'Serviced Apartment in Binh Thanh',
@@ -241,7 +241,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 31,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'workspace', 'air_conditioning', 'kitchen', 'balcony'],
-                'description' => 'Căn hộ dịch vụ tiện nghi tại Bình Thạnh, gần Vinhomes Central Park. Vị trí gần trung tâm, giao thông thuận lợi và có ban công đón gió mát mẻ.',
+                'description' => 'Căn hộ dịch vụ tiện nghi tại Bình Thạnh, gần Vinhomes Central Park. Vị trí gần trung tâm, giao thông thuận lợi và có ban công đón gió mát mẻ. / Convenient serviced apartment in Binh Thanh, near Vinhomes Central Park. Close to the center, easy transport, breezy balcony.',
             ],
             [
                 'title' => 'Classic House in Phu Nhuan',
@@ -255,7 +255,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 19,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'kitchen', 'parking', 'air_conditioning', 'balcony'],
-                'description' => 'Nhà phố mang phong cách cổ điển tại Phú Nhuận. Nằm trong con hẻm văn minh yên tĩnh, phòng ngủ rộng rãi thích hợp lưu trú gia đình.',
+                'description' => 'Nhà phố mang phong cách cổ điển tại Phú Nhuận. Nằm trong con hẻm văn minh yên tĩnh, phòng ngủ rộng rãi thích hợp lưu trú gia đình. / Classic townhouse in Phu Nhuan. Situated in a civilized, quiet alley, spacious bedrooms suitable for families.',
             ],
             [
                 'title' => 'Budget Studio in District 4',
@@ -269,7 +269,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 48,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'air_conditioning', 'kitchen'],
-                'description' => 'Studio giá rẻ tại Quận 4, chỉ qua cây cầu là tới Quận 1. Căn hộ gần trung tâm ăn uống sầm uất nhưng vẫn đảm bảo sự yên tĩnh ban đêm.',
+                'description' => 'Studio giá rẻ tại Quận 4, chỉ qua cây cầu là tới Quận 1. Căn hộ gần trung tâm ăn uống sầm uất nhưng vẫn đảm bảo sự yên tĩnh ban đêm. / Budget studio in District 4, just across the bridge to District 1. Close to busy dining areas but quiet at night.',
             ],
             [
                 'title' => 'Modern Apartment in District 7',
@@ -283,7 +283,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 35,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'workspace', 'balcony', 'air_conditioning', 'kitchen', 'pool'],
-                'description' => 'Căn hộ chung cư hiện đại tại Phú Mỹ Hưng Quận 7. View cảnh quan sông nước xanh mát, ban công thoáng mát và môi trường trong lành yên tĩnh.',
+                'description' => 'Căn hộ chung cư hiện đại tại Phú Mỹ Hưng Quận 7. View cảnh quan sông nước xanh mát, ban công thoáng mát và môi trường trong lành yên tĩnh. / Modern apartment in Phu My Hung, District 7. Scenic green river views, cool balcony, fresh and quiet environment.',
             ],
             [
                 'title' => 'Cozy Loft Apartment in District 3',
@@ -297,7 +297,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 27,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'workspace', 'kitchen', 'air_conditioning', 'balcony'],
-                'description' => 'Căn hộ gác lửng xinh xắn tại Quận 3. Thiết kế tối ưu không gian, yên tĩnh để làm việc hiệu quả và ban công nhỏ đầy hoa mộng mơ.',
+                'description' => 'Căn hộ gác lửng xinh xắn tại Quận 3. Thiết kế tối ưu không gian, yên tĩnh để làm việc hiệu quả và ban công nhỏ đầy hoa mộng mơ. / Cozy loft apartment in District 3. Space-optimized design, quiet for productive work, and a small flowery balcony.',
             ],
             [
                 'title' => 'Duplex Penthouse in District 2',
@@ -311,7 +311,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 14,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'workspace', 'balcony', 'air_conditioning', 'kitchen', 'pool', 'gym'],
-                'description' => 'Căn hộ thông tầng Duplex tại Quận 2. Không gian sống đẳng cấp với trần cao kính lớn, view sông Sài Gòn, ban công thoáng mát lộng gió.',
+                'description' => 'Căn hộ thông tầng Duplex tại Quận 2. Không gian sống đẳng cấp với trần cao kính lớn, view sông Sài Gòn, ban công thoáng mát lộng gió. / Duplex penthouse in District 2. Premium living space with double-height ceiling, glass walls, Saigon river view, breezy balcony.',
             ],
             [
                 'title' => 'Wooden House in District 9',
@@ -325,7 +325,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 9,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'kitchen', 'parking', 'bbq'],
-                'description' => 'Nhà gỗ mộc mạc phong cách vintage tại Quận 9 cũ. Sân vườn nhiều hoa trái, không khí trong lành, cực kỳ yên tĩnh để làm việc sáng tạo.',
+                'description' => 'Nhà gỗ mộc mạc phong cách vintage tại Quận 9 cũ. Sân vườn nhiều hoa trái, không khí trong lành, cực kỳ yên tĩnh để làm việc sáng tạo. / Rustic vintage-style wooden house in District 9. Fruit garden, fresh air, extremely quiet for creative work.',
             ],
             
             // --- MORE HANOI ---
@@ -341,7 +341,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 34,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'workspace', 'balcony', 'air_conditioning', 'kitchen'],
-                'description' => 'Căn hộ gia đình rộng rãi tại Cầu Giấy. Gần nhiều trường đại học lớn, khu văn phòng sầm uất nhưng nằm trong tòa nhà yên tĩnh để làm việc.',
+                'description' => 'Căn hộ gia đình rộng rãi tại Cầu Giấy. Gần nhiều trường đại học lớn, khu văn phòng sầm uất nhưng nằm trong tòa nhà yên tĩnh để làm việc. / Spacious family apartment in Cau Giay. Near major universities and busy office areas, but located in a quiet building for work.',
             ],
             [
                 'title' => 'Sky Studio near West Lake',
@@ -355,7 +355,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 51,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'workspace', 'balcony', 'air_conditioning', 'kitchen'],
-                'description' => 'Căn hộ Studio nhỏ xinh trên cao gần Hồ Tây, quận Tây Hồ. Ban công thoáng mát hướng ra mặt nước lộng gió, cực kỳ chill và yên tĩnh.',
+                'description' => 'Căn hộ Studio nhỏ xinh trên cao gần Hồ Tây, quận Tây Hồ. Ban công thoáng mát hướng ra mặt nước lộng gió, cực kỳ chill và yên tĩnh. / Lovely high-rise studio near West Lake, Tay Ho district. Breezy balcony facing the windy water, very chill and quiet.',
             ],
             [
                 'title' => 'Ancient Quarter Studio in Hoan Kiem',
@@ -369,7 +369,7 @@ class ListingSeeder extends Seeder
                 'review_count' => 78,
                 'thumbnail_url' => 'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=600&q=80',
                 'amenities' => ['wifi', 'air_conditioning', 'kitchen', 'balcony'],
-                'description' => 'Căn hộ studio nhỏ xinh nằm sâu trong ngõ cổ phố cổ Hoàn Kiếm, mang nét hoài niệm Hà Nội xưa. Gần trung tâm sầm uất nhưng phòng ngủ vẫn yên tĩnh.',
+                'description' => 'Căn hộ studio nhỏ xinh nằm sâu trong ngõ cổ phố cổ Hoàn Kiếm, mang nét hoài niệm Hà Nội xưa. Gần trung tâm sầm uất nhưng phòng ngủ vẫn yên tĩnh. / Charming studio tucked deep in the historic alleys of Hoan Kiem Old Quarter, carrying old Hanoi vibes. Close to the center but quiet.',
             ]
         ];
 

@@ -1,7 +1,7 @@
 # NestFind — Take-Home Engineering Challenge Documentation
 
 **Position:** Full-Stack & AI Engineer  
-**Tech Stack:** Laravel 13 (Sail / Docker Backend), ReactJS (Frontend Matrix), Tailwind CSS (Styling Layer), Gemini 1.5 Flash via Google AI SDK (Semantic Intelligence)
+**Tech Stack:** Laravel 13 (Sail / Docker Backend), ReactJS (Frontend), Tailwind CSS (Styling Layer), Gemini 1.5 Flash via Google AI SDK (Semantic Intelligence)
 
 ---
 
@@ -11,7 +11,7 @@
 
 Traditional property and rental platforms rely heavily on deterministic, rigid parametric search parameters (dropdown menus, date pickers, numeric counters, and binary option checkboxes). While effective for highly structured criteria, these systems break down when faced with **nuanced, qualitative, situational, and natural human behaviors**.
 
-By reviewing the provided `nestfind.jpg` user interface, users are constrained to searching purely by City, Check-in/Check-out dates, and Guest counts. If a user has a specific situational requirement — such as _"a quiet studio apartment in Ba Dinh with a sunlit balcony suitable for remote work under $50/night"_ — they are forced to manually enter the broad location, iterate through dozens of generic product listing cards, open multiple detail pages, and meticulously parse textual property descriptions to confirm compatibility. This creates immense cognitive friction and leads to potential user drop-off.
+By reviewing the provided `nestfind.jpg` user interface, users are constrained to searching purely by City, Check-in/Check-out dates, and Guest counts. If a user has a specific situational requirement — such as _"a quiet studio apartment in Hà Nội with a sunlit balcony suitable for remote work under $50/night"_ — they are forced to manually enter the broad location, iterate through dozens of generic product listing cards, open multiple detail pages, and meticulously parse textual property descriptions to confirm compatibility. This creates immense cognitive friction and leads to potential user drop-off.
 
 **The Solution:** The **AI Smart Search Bar** transforms the primary search interface on the `nestfind.jpg` layout into a Natural Language User Interface (NLUI). It processes unstructured queries, extracts deep semantic constraints, normalizes variations (such as currencies and local accents), and translates them into machine-readable parameters.
 
