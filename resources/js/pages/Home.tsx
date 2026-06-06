@@ -6,7 +6,10 @@ import { StatsCard, PropertyCard } from "@/components/ui/Card";
 import PropertyCardSkeleton from "@/components/ui/PropertyCardSkeleton";
 import { PROPERTY_STYLES } from "@/constants/propertyStyles";
 import { isNaturalLanguage } from "@/utils/nlp";
-import { fetchListings as apiFetchListings, fetchAiSearch as apiFetchAiSearch } from "@/api/listings";
+import {
+    fetchListings as apiFetchListings,
+    fetchAiSearch as apiFetchAiSearch,
+} from "@/api/listings";
 import type { Listing, AiFeedback } from "@/types/listings";
 import {
     MapPin,
@@ -124,7 +127,10 @@ const Home: React.FC = () => {
     }, [location, fetchListings, fetchAiSearch]);
 
     const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
-        if (e.key === "Enter") handleSearch();
+        if (e.key === "Enter") {
+            e.preventDefault();
+            handleSearch();
+        }
     };
 
     // ── Filter tag handler ───────────────────────────────────────────────────

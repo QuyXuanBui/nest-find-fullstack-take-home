@@ -29,18 +29,38 @@ class ListingController extends Controller
             $type = strtolower($request->type);
             $typeMap = [
                 'studio' => 'Studio',
+                'phòng đơn' => 'Studio',
                 'apartment' => 'Apartment',
+                'căn hộ' => 'Apartment',
+                'chung cư' => 'Apartment',
+                'duplex' => 'Apartment',
+                'penthouse' => 'Apartment',
                 'house' => 'House',
+                'nhà riêng' => 'House',
+                'nhà nguyên căn' => 'House',
+                'nhà phố' => 'House',
                 'villa' => 'Villa',
+                'biệt thự' => 'Villa',
             ];
             if (isset($typeMap[$type])) {
                 $query->where('property_type', $typeMap[$type]);
+            } else {
+                $query->where('property_type', 'like', '%' . $request->type . '%');
             }
         }
 
         // Filter by city (e.g. Hanoi, Da Nang, HCM)
         if ($request->has('city') && !empty($request->city)) {
-            $query->where('location_city', 'like', '%' . $request->city . '%');
+            $city = strtolower($request->city);
+            if (str_contains($city, 'hà nội') || str_contains($city, 'hanoi') || str_contains($city, 'hn') || str_contains($city, 'ha noi')) {
+                $query->where('location_city', 'Hanoi');
+            } elseif (str_contains($city, 'đà nẵng') || str_contains($city, 'da nang') || str_contains($city, 'dn')) {
+                $query->where('location_city', 'Da Nang');
+            } elseif (str_contains($city, 'hồ chí minh') || str_contains($city, 'ho chi minh') || str_contains($city, 'hcm') || str_contains($city, 'sài gòn') || str_contains($city, 'saigon') || str_contains($city, 'sg')) {
+                $query->where('location_city', 'HCM');
+            } else {
+                $query->where('location_city', 'like', '%' . $request->city . '%');
+            }
         }
 
         // Filter by district (e.g. Tay Ho, Ba Dinh)
@@ -122,8 +142,9 @@ class ListingController extends Controller
         }
 
         if (!empty($filters['keywords']) && is_array($filters['keywords'])) {
-            $dbQuery->where(function ($q) use ($filters) {
-                foreach ($filters['keywords'] as $keyword) {
+            $expandedKeywords = $this->geminiService->expandKeywords($filters['keywords']);
+            $dbQuery->where(function ($q) use ($expandedKeywords) {
+                foreach ($expandedKeywords as $keyword) {
                     $q->orWhere('description', 'like', '%' . $keyword . '%')
                       ->orWhere('title', 'like', '%' . $keyword . '%')
                       ->orWhere('amenities', 'like', '%' . $keyword . '%');

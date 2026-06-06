@@ -184,4 +184,65 @@ class ListingApiTest extends TestCase
         $this->assertCount(1, $response->json('data'));
         $this->assertEquals('Villa Da Nang', $response->json('data.0.title'));
     }
+
+    /**
+     * Test AI smart search fallback parser with English query terms.
+     */
+    public function test_ai_search_english_fallback_quiet_studio(): void
+    {
+        config(['services.gemini.key' => null]);
+
+        $response = $this->postJson('/api/v1/listings/ai-search', [
+            'query' => 'a quiet studio in Ba Dinh district',
+        ]);
+
+        $response->assertStatus(200);
+        $this->assertEquals('Studio', $response->json('parsed_filters.property_type'));
+        $this->assertEquals('Ba Dinh', $response->json('parsed_filters.location_district'));
+        $this->assertContains('quiet', $response->json('parsed_filters.keywords'));
+
+        // Should return only 1 result matching Studio Ba Dinh
+        $this->assertCount(1, $response->json('data'));
+        $this->assertEquals('Studio Ba Dinh', $response->json('data.0.title'));
+    }
+
+    /**
+     * Test AI smart search fallback parser with English price range and property type.
+     */
+    public function test_ai_search_english_fallback_price_range_apartment(): void
+    {
+        config(['services.gemini.key' => null]);
+
+        $response = $this->postJson('/api/v1/listings/ai-search', [
+            'query' => 'apartment between 50 and 100 usd in hanoi',
+        ]);
+
+        $response->assertStatus(200);
+        $this->assertEquals('Apartment', $response->json('parsed_filters.property_type'));
+        $this->assertEquals('Hanoi', $response->json('parsed_filters.location_city'));
+        $this->assertEquals(50, $response->json('parsed_filters.price_min'));
+        $this->assertEquals(100, $response->json('parsed_filters.price_max'));
+
+        $this->assertCount(1, $response->json('data'));
+        $this->assertEquals('Apartment Tay Ho', $response->json('data.0.title'));
+    }
+
+    /**
+     * Test traditional search filtering normalizes accented city names.
+     */
+    public function test_traditional_search_normalizes_accented_city_names(): void
+    {
+        // Querying for "Hà Nội" (accented) should normalize to "Hanoi" and return Hanoi listings
+        $response = $this->getJson('/api/v1/listings?city=Hà Nội');
+
+        $response->assertStatus(200);
+        // There are 2 Hanoi listings in setUp (Studio Ba Dinh, Apartment Tay Ho)
+        $this->assertCount(2, $response->json('data'));
+        
+        // Querying for "biệt thự" (accented) should normalize to "Villa"
+        $response = $this->getJson('/api/v1/listings?type=biệt thự');
+        $response->assertStatus(200);
+        $this->assertCount(1, $response->json('data'));
+        $this->assertEquals('Villa Da Nang', $response->json('data.0.title'));
+    }
 }
