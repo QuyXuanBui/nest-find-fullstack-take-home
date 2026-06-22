@@ -1,6 +1,6 @@
 # NestFind — Take-Home Engineering Challenge Documentation
 
-**Position:** Full-Stack & AI Engineer  
+**Position:** Full-Stack Developer
 **Tech Stack:** Laravel 13 (Sail / Docker Backend), ReactJS (Frontend), Tailwind CSS (Styling Layer), Gemini 1.5 Flash via Google AI SDK (Semantic Intelligence)
 
 ---
